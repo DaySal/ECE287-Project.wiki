@@ -1,1 +1,1 @@
-![Thumbstick to control horizontal movement](file:///C:/Users/salyerd2/Pictures/Saved%20Pictures/Thumbstick.jpg)
+![](https://github.com/DaySal/ECE287-Project/blob/main/wiki_images/Thumbstick.jpg)
