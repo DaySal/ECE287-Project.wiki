@@ -1,1 +1,1 @@
-![](https://github.com/DaySal/ECE287-Project/blob/main/wiki_images/Thumbstick.jpg)
+<img src="https://github.com/DaySal/ECE287-Project/blob/main/wiki_images/GameOnScreen-min.jpg" width="200" />
