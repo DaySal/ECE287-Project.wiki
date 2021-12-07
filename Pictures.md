@@ -1,1 +1,1 @@
-(post images of the design,the thumbstick and breadboard would be good here)
+![](file:///C:/Users/salyerd2/Pictures/Saved%20Pictures/Thumbstick.jpg)
