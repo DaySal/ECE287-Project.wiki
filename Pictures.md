@@ -1,1 +1,1 @@
-![](file:///C:/Users/salyerd2/Pictures/Saved%20Pictures/Thumbstick.jpg)
+![Thumbstick to control horizontal movement](file:///C:/Users/salyerd2/Pictures/Saved%20Pictures/Thumbstick.jpg)
