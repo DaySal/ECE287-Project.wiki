@@ -1,1 +1,1 @@
-<img src="https://github.com/DaySal/ECE287-Project/blob/main/wiki_images/GameOnScreen-min.jpg" width="200" />
+<img src="https://github.com/DaySal/ECE287-Project/blob/main/wiki_images/GameOnScreen-min.jpg" width="1000" />
