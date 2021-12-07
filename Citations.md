@@ -1,1 +1,3 @@
-(Other students, professors, or online tools we used to help build our project)
+Here are the outside sources we used.
+John
+Oben
