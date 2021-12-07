@@ -1,1 +1,1 @@
-<video src = 'https://www.cutyt.com/mediaplayer?url=https://cutytne.blob.core.windows.net/media/22no_v2UboM_137_bestaudio_0_49.3_637745013253350352.mp4' width=1000/>
+<video src = "https://www.cutyt.com/mediaplayer?url=https://cutytne.blob.core.windows.net/media/22no_v2UboM_137_bestaudio_0_49.3_637745013253350352.mp4" width=1000/>
